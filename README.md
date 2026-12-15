@@ -39,10 +39,3 @@ You can turn raw ideas or voiceovers into repeatable, studio-grade animated vide
 - **Separation of Concerns:** Keep **research**, **style locking**, **generation**, and **automated QA** as distinct stages so your workflow stays predictable as your library grows.
 
 ---
-
-## Quick Checklist for Your Next Video
-- [ ] Pick a reference style and extract camera, color, and pacing rules.
-- [ ] Lock those rules into your `SKILL.md` Style Bible.
-- [ ] Generate 3D scenes/cutaways and camera motion.
-- [ ] Run automated visual checks to catch layout or color issues.
-- [ ] Sync voiceover, timing, and sound effects (or test a 1-click voiceover-to-video pass first).
